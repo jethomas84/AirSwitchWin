@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+.vs/
+AirSwitchMac/
+HANDOFF.md
+scan.txt
+dist/*
+!dist/AirSwitchWin.zip

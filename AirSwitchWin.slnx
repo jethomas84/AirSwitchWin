@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/AirSwitchCore.Tests/">
+    <Project Path="AirSwitchCore.Tests/AirSwitchCoreTests.csproj" />
+  </Folder>
+  <Project Path="AirSwitch/AirSwitch.csproj" />
+  <Project Path="AirSwitchCore/AirSwitchCore.csproj" />
+</Solution>
